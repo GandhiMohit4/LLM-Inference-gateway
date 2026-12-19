@@ -1,0 +1,8 @@
+backends:
+  - name: vllm-A
+    url: http://localhost:8001
+    max_concurrency: 8
+
+  - name: vllm-B
+    url: http://localhost:8002
+    max_concurrency: 8
